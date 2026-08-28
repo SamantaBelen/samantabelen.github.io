@@ -1,0 +1,358 @@
+/* ==========================================================================
+   Custom site styles
+   Hero, project cards, CV blocks and the shared button treatment.
+   Kept here so pages stay free of inline <style> blocks.
+   ========================================================================== */
+
+/*
+   Type refinements
+   ========================================================================== */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  color: $ink;
+  letter-spacing: -0.01em;
+}
+
+.page__content {
+  h2 {
+    margin-top: 2em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid $border-color;
+    font-size: $type-size-3;
+  }
+
+  h3 {
+    margin-top: 1.6em;
+    font-size: $type-size-4;
+  }
+}
+
+/*
+   Hero
+   ========================================================================== */
+
+.hero {
+  margin-bottom: 2.5em;
+
+  &__eyebrow {
+    margin-bottom: 0.6em;
+    color: $accent-color;
+    font-family: $sans-serif;
+    font-size: $type-size-6;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  &__lead,
+  .page__content &__lead {
+    margin-bottom: 0.6em;
+    color: $ink;
+    font-family: $serif;
+    font-size: $type-size-3;
+    line-height: 1.35;
+
+    @include breakpoint($medium) {
+      font-size: $type-size-2;
+    }
+  }
+
+  p {
+    font-size: $type-size-5;
+  }
+}
+
+/*
+   Buttons
+   ========================================================================== */
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin: 1.75em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page__content .btn--pill,
+.page__content .btn--pill:hover,
+.page__content .project-card,
+.page__content .project-card:hover {
+  text-decoration: none;
+}
+
+.btn--pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.6em 1.15em;
+  border: 1px solid $border-color;
+  border-radius: 999px;
+  background-color: transparent;
+  color: $ink;
+  font-family: $sans-serif;
+  font-size: 0.85em;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:hover,
+  &:focus {
+    border-color: $accent-color;
+    background-color: $accent-color-soft;
+    color: $accent-color-dark;
+    text-decoration: none;
+  }
+
+  &.btn--solid {
+    border-color: $accent-color;
+    background-color: $accent-color;
+    color: #fff;
+
+    &:hover,
+    &:focus {
+      border-color: $accent-color-dark;
+      background-color: $accent-color-dark;
+      color: #fff;
+    }
+  }
+}
+
+/*
+   Focus areas
+   ========================================================================== */
+
+.focus-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25em;
+  margin: 1.5em 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.focus-card {
+  padding: 1.25em 1.35em;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  background-color: $surface-color;
+
+  h3 {
+    margin: 0 0 0.4em;
+    font-family: $sans-serif;
+    font-size: 0.95em;
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  p {
+    margin: 0;
+    color: $text-color;
+    font-size: 0.85em;
+    line-height: 1.55;
+  }
+}
+
+/*
+   Project cards
+   ========================================================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5em;
+  margin: 1.5em 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  background-color: #fff;
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+
+  &:hover,
+  &:focus {
+    border-color: mix($accent-color, $border-color, 45%);
+    box-shadow: 0 10px 24px rgba(22, 24, 29, 0.09);
+    text-decoration: none;
+    transform: translateY(-3px);
+  }
+
+  &__media {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    padding: 0.5em;
+    border-bottom: 1px solid $border-color;
+    background-color: $surface-color;
+    object-fit: contain;
+  }
+
+  &__body {
+    padding: 1em 1.15em 1.15em;
+  }
+
+  &__venue {
+    display: block;
+    margin-bottom: 0.35em;
+    color: $accent-color;
+    font-family: $sans-serif;
+    font-size: 0.7em;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    display: block;
+    margin-bottom: 0.35em;
+    color: $ink;
+    font-family: $serif;
+    font-size: 1.05em;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  &__note {
+    display: block;
+    color: $text-color;
+    font-family: $sans-serif;
+    font-size: 0.8em;
+    line-height: 1.5;
+  }
+}
+
+/*
+   CV page
+   ========================================================================== */
+
+.cv-list {
+  margin: 0.75em 0 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    padding-left: 1.1em;
+    border-left: 2px solid $border-color;
+    margin-bottom: 1.35em;
+  }
+}
+
+.cv-entry {
+  &__role {
+    display: block;
+    color: $ink;
+    font-size: 1.02em;
+    font-weight: 600;
+  }
+
+  &__org {
+    display: block;
+    margin-top: 0.15em;
+    color: $text-color;
+    font-size: 0.92em;
+  }
+
+  &__meta {
+    display: block;
+    margin-top: 0.15em;
+    color: $muted-color;
+    font-family: $sans-serif;
+    font-size: 0.82em;
+  }
+
+  &__date {
+    display: block;
+    margin-bottom: 0.2em;
+    color: $muted-color;
+    font-family: $sans-serif;
+    font-size: 0.75em;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+  margin: 1em 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include breakpoint($small) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.skill-card {
+  padding: 1em 1.2em;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  background-color: $surface-color;
+
+  h3 {
+    margin: 0 0 0.4em;
+    font-family: $sans-serif;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  p {
+    margin: 0;
+    color: $text-color;
+    font-size: 0.85em;
+    line-height: 1.6;
+  }
+}
+
+/*
+   Sidebar author profile
+   ========================================================================== */
+
+/* Below $large the avatar sits in a 150px table-cell, but the theme lets the
+   image grow to 175px, which pushes it under the name. Keep it in its cell. */
+.author__avatar img {
+  max-width: 100%;
+  border-radius: 50%;
+
+  @include breakpoint($large) {
+    max-width: 175px;
+  }
+}
+
+.author__name {
+  font-family: $serif;
+}
+
+.author__bio {
+  color: $muted-color;
+}
