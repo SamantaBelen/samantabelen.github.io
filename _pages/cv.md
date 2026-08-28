@@ -9,109 +9,108 @@ redirect_from:
 
 {% include base_path %}
 
+<div class="btn-row" markdown="0">
+  <a class="btn--pill btn--solid" href="/files/Samanta_CV.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> Download PDF</a>
+  <a class="btn--pill" href="mailto:samanrod@umich.edu"><i class="fas fa-envelope" aria-hidden="true"></i> samanrod@umich.edu</a>
+</div>
+
 ## Education
 
-- **Ph.D. in Robotics**, University of Michigan, Ann Arbor, MI, 2025  
-- **M.S. in Robotics**, University of Michigan, Ann Arbor, MI, 2024  
-- **B.S. in Mechanical Engineering**, Florida International University, 2020 *(Summa Cum Laude)*  
-
-## Work Experience
-
-<ul class="tight-list">
-
-  <li><strong>June 2020 – March 2025: Graduate Student Researcher (Fellowship-Funded)</strong>
-    <ul>
-      <li>University of Michigan, Ann Arbor</li>
-      <li>Manipulation and Mechanisms Intelligence Laboratory <a href="https://www.mmintlab.com">MMINT</a></li>
-      <li>Supervisor: <a href="https://www.mmintlab.com/people/nima-fazeli/">Nima Fazeli</a></li>
-    </ul>
+<ul class="cv-list" markdown="0">
+  <li>
+    <span class="cv-entry__date">2025</span>
+    <span class="cv-entry__role">Ph.D. in Robotics</span>
+    <span class="cv-entry__org">University of Michigan, Ann Arbor</span>
+    <span class="cv-entry__meta">Dissertation defended November 2025</span>
   </li>
-
-  <li><strong>June 2021 – August 2021: Intern</strong>
-    <ul>
-      <li>Oak Ridge National Laboratory, Tennessee</li>
-      <li>Manufacturing Division</li>
-      <li>Advisor: Peter Wang</li>
-    </ul>
+  <li>
+    <span class="cv-entry__date">2024</span>
+    <span class="cv-entry__role">M.S. in Robotics</span>
+    <span class="cv-entry__org">University of Michigan, Ann Arbor</span>
   </li>
-
-  <li><strong>Sep 2019 – Jul 2020: Undergraduate Researcher</strong>
-    <ul>
-      <li>Florida International University, Florida</li>
-      <li>Applied Research Center</li>
-      <li>Advisor: Anthony Abrahao</li>
-    </ul>
+  <li>
+    <span class="cv-entry__date">2020</span>
+    <span class="cv-entry__role">B.S. in Mechanical Engineering</span>
+    <span class="cv-entry__org">Florida International University</span>
+    <span class="cv-entry__meta">Summa Cum Laude</span>
   </li>
-
-  <li><strong>May 2019 – Aug 2019: Undergraduate Researcher, Summer Research Internship</strong>
-    <ul>
-      <li>University of Illinois, Urbana-Champaign</li>
-      <li>POETS Research Center</li>
-      <li>Advisor: James Allison</li>
-    </ul>
-  </li>
-
 </ul>
 
-<style>
-  .tight-list li {
-  margin-bottom: 5px; /* Adjust this value to your preference */
-}
+## Experience
 
-.tight-list ul {
-  margin-top: 0px;
-  padding-left: 20px;
-}
-
-.tight-list ul li {
-  margin-bottom: 1px; /* Adjust for tighter sub-bullet spacing */
-}
-</style>
-
-
-
-
-Publications
-======
-  <ul>
-    {% for post in site.publications reversed %}
-      {% include archive-single-cv.html %}
-    {% endfor %}
-  </ul>
-
-
-## Reviewing
-
-- Primary Reviewer: ICRA (2024, 2025), CoRL (2025), RA-L (2025)  
-
-
-## Mentoring
-
-- Chitrangada Devulapalli (2025) – Master’s student in Robotics, University of Michigan  
-- Kevin So (2023) – Master’s student in Robotics, University of Michigan  
-- Dereck Fermin Oliveras (2022) – Master’s student in Robotics, University of Michigan  
-
-
-## Leadership & Service
-
-- Officer, **Robotics Graduate Student Council (RGSC)** — *2022–2024*  
-- Member, **DEI/RCE Committee, Robotics Department** — *2022–2024*  
-
-
-## Awards & Scholarships
-
-- **NSF Graduate Research Fellowship (GRFP)** — 2021–2026  
-- **GEM Fellowship** — 2021–2026  
-- **Rackham Presidential Graduate Fellowship**, University of Michigan — 2022  
-- **Outstanding Graduate Student in Mechanical Engineering**, FIU — 2020  
-- **Winner**, International Atomic Energy Agency Challenge — 2020  
-- **NSF SURP Fellowship**, POETS Research Center — 2019  
-
+<ul class="cv-list" markdown="0">
+  <li>
+    <span class="cv-entry__date">Jun 2020 &ndash; Mar 2025</span>
+    <span class="cv-entry__role">Graduate Student Researcher (Fellowship-Funded)</span>
+    <span class="cv-entry__org">Manipulation and Mechanisms Intelligence Laboratory (<a href="https://www.mmintlab.com">MMINT</a>), University of Michigan</span>
+    <span class="cv-entry__meta">Advisor: <a href="https://www.mmintlab.com/people/nima-fazeli/">Nima Fazeli</a></span>
+  </li>
+  <li>
+    <span class="cv-entry__date">Jun 2021 &ndash; Aug 2021</span>
+    <span class="cv-entry__role">Intern, Manufacturing Division</span>
+    <span class="cv-entry__org">Oak Ridge National Laboratory, Tennessee</span>
+    <span class="cv-entry__meta">Advisor: Peter Wang</span>
+  </li>
+  <li>
+    <span class="cv-entry__date">Sep 2019 &ndash; Jul 2020</span>
+    <span class="cv-entry__role">Undergraduate Researcher</span>
+    <span class="cv-entry__org">Applied Research Center, Florida International University</span>
+    <span class="cv-entry__meta">Advisor: Anthony Abrahao</span>
+  </li>
+  <li>
+    <span class="cv-entry__date">May 2019 &ndash; Aug 2019</span>
+    <span class="cv-entry__role">Undergraduate Researcher, Summer Research Internship</span>
+    <span class="cv-entry__org">POETS Research Center, University of Illinois Urbana-Champaign</span>
+    <span class="cv-entry__meta">Advisor: James Allison</span>
+  </li>
+</ul>
 
 ## Skills
 
-**Hardware:** KUKA LBR iiwa Med R820, DIGIT, GelSlim, GelSight, TRI Soft Bubble, Intel RealSense, ATI F/T sensor  
-**Programming:** Python, MATLAB  
-**Languages:** Spanish (native), English (fluent)  
-  
+<div class="skill-grid" markdown="0">
+  <div class="skill-card">
+    <h3>Machine Learning</h3>
+    <p>Diffusion and generative models, contrastive self-supervised learning, multimodal representation learning, imitation learning, reinforcement learning, pose estimation</p>
+  </div>
+  <div class="skill-card">
+    <h3>Languages &amp; Tools</h3>
+    <p>Python, PyTorch, MATLAB, ROS, Git, Linux</p>
+  </div>
+  <div class="skill-card">
+    <h3>Tactile &amp; Robot Hardware</h3>
+    <p>GelSlim, Soft Bubble, GelSight, DIGIT, ATI force/torque sensors, Intel RealSense, KUKA LBR iiwa Med R820</p>
+  </div>
+  <div class="skill-card">
+    <h3>Spoken Languages</h3>
+    <p>Spanish (native), English (fluent)</p>
+  </div>
+</div>
 
+## Publications
+
+<ul>
+  {% for post in site.publications reversed %}
+    {% include archive-single-cv.html %}
+  {% endfor %}
+</ul>
+
+## Awards & Fellowships
+
+- **NSF Graduate Research Fellowship (GRFP)** — 2021–2026
+- **GEM Fellowship** — 2021–2026
+- **Rackham Presidential Graduate Fellowship**, University of Michigan — 2022
+- **Outstanding Graduate Student in Mechanical Engineering**, FIU — 2020
+- **Winner**, International Atomic Energy Agency Challenge — 2020
+- **NSF SURP Fellowship**, POETS Research Center — 2019
+
+## Service
+
+- **Reviewer:** ICRA (2024, 2025), CoRL (2025), RA-L (2025)
+- **Officer**, Robotics Graduate Student Council (RGSC) — 2022–2024
+- **Member**, DEI/RCE Committee, Robotics Department — 2022–2024
+
+## Mentoring
+
+- Chitrangada Devulapalli (2025) — M.S. Robotics, University of Michigan
+- Kevin So (2023) — M.S. Robotics, University of Michigan
+- Dereck Fermin Oliveras (2022) — M.S. Robotics, University of Michigan

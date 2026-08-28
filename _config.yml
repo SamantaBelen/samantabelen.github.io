@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Samanta Rodriguez"
 title_separator          : "-"
 name                     : &name "Samanta Rodriguez"
-description              : &description "Robotics Researcher"
+description              : &description "Robotics researcher working on tactile perception, generative models, and robot learning."
 url                      : https://samantabelen.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "samantabelen/samantabelen.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Samanta Rodriguez"
   avatar           : "profile.png"
-  bio              : "PhD & Roboticist"
+  bio              : "Robotics Ph.D. &mdash; tactile perception & robot learning"
   location         : "Ann Arbor, MI"
   employer         : "University of Michigan"
   pubmed           :
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      :
   lastfm           :
-  linkedin         :
+  linkedin         :   # your LinkedIn username only, e.g. "samanta-rodriguez" (not the full URL)
   orcid            : 
   pinterest        :
   soundcloud       :

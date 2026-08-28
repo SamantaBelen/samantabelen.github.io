@@ -1,11 +1,10 @@
 # Authors
 
-Name Name:
-  name        : "Samanta Rodriguez"
-  uri         : "http://samantabelen.github.io"
-  email       : "name@name.com"
-  bio         : "This is the first name."
-  avatar      : "bio-photo-2.jpg"
-  twitter     : "name"
-  google_plus : "Name"
-  googlescholar : https://scholar.google.com/citations?user=40qJCVcAAAAJ&hl=en&authuser=1
+Samanta Rodriguez:
+  name          : "Samanta Rodriguez"
+  uri           : "https://samantabelen.github.io"
+  email         : "samanrod@umich.edu"
+  bio           : "Robotics Ph.D. &mdash; tactile perception & robot learning"
+  avatar        : "profile.png"
+  googlescholar : "https://scholar.google.com/citations?user=40qJCVcAAAAJ&hl=en"
+  github        : "samantabelen"
